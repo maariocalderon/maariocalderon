@@ -18,7 +18,7 @@ I'm also pursuing a Master's Degree in Artificial Intelligence Applied to Sport,
 
 **Programming & Data:** Python, SQL, pandas, NumPy
 
-**Visualization:** Matplotlib, Seaborn, Plotly, Power BI
+**Visualization:** Matplotlib, Seaborn, Plotly, Power BI, Tableau
 
 **Development:** Streamlit, Jupyter Notebook, GitHub
 
